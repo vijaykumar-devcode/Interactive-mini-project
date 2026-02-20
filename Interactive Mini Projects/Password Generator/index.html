@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modern Password Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Password Generator</h1>
+
+    <div class="output-box">
+      <input type="text" id="password" readonly>
+      <button id="copyBtn">Copy</button>
+    </div>
+
+    <div class="settings">
+      <div class="setting">
+        <label>Password Length</label>
+        <div class="length-box">
+          <input type="range" min="4" max="30" value="12" id="lengthSlider">
+          <span id="lengthValue">12</span>
+        </div>
+      </div>
+
+      <div class="setting">
+        <label><input type="checkbox" id="uppercase" checked> Uppercase</label>
+      </div>
+
+      <div class="setting">
+        <label><input type="checkbox" id="lowercase" checked> Lowercase</label>
+      </div>
+
+      <div class="setting">
+        <label><input type="checkbox" id="numbers" checked> Numbers</label>
+      </div>
+
+      <div class="setting">
+        <label><input type="checkbox" id="symbols"> Symbols</label>
+      </div>
+
+      <div class="strength">
+        <span>Password Strength:</span>
+        <div id="strengthIndicator"></div>
+      </div>
+
+      <button class="generate-btn" id="generateBtn">
+        Generate Password
+      </button>
+    </div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
